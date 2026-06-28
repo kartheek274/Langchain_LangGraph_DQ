@@ -1,0 +1,8 @@
+Outlet_Type,Outlet_Location_Type,total_sales,average_sales,total_items,anomaly_count
+Grocery Store,Tier 1,179694.0936,340.3297227272727,528,55
+Grocery Store,Tier 3,188340.1724,339.351661981982,555,42
+Supermarket Type1,Tier 1,4302364.9784,2313.0994507526884,1860,9
+Supermarket Type1,Tier 2,6472313.7064,2323.9905588509873,2785,17
+Supermarket Type1,Tier 3,2142663.5782,2298.995255579399,932,6
+Supermarket Type2,Tier 3,1851822.83,1995.498739224138,928,2
+Supermarket Type3,Tier 3,3453926.0513999998,3694.0385576470585,935,40
